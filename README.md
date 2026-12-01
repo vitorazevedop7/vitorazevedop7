@@ -3,9 +3,10 @@
 </p>
 
 Hi, I'm Vitor: full-stack developer and Software Engineering student at PUC Minas, in Belo Horizonte, Brazil.
-The software I build is in real use: the case management system of an NGO that supports survivors
-of domestic violence, online booking for a barbershop, and a desktop app that transcribes meetings
-with AI running 100% on your own computer.
+I build complete products, from the first benchmark to a working release: the case management
+system an NGO that supports survivors of domestic violence uses every day, a booking and management
+system built for a three-barber shop, and a desktop app that transcribes meetings with AI running
+100% on your own computer.
 
 **Open to internships and remote junior roles.**
 
@@ -32,7 +33,7 @@ with AI running 100% on your own computer.
     <td width="33%" valign="top">
       <a href="https://github.com/vitorazevedop7/AugustoBarbearia"><img src="https://raw.githubusercontent.com/vitorazevedop7/AugustoBarbearia/main/docs/media/painel.webp" alt="Augusto Barbearia: the admin dashboard"></a>
       <h3><a href="https://github.com/vitorazevedop7/AugustoBarbearia">Augusto Barbearia</a></h3>
-      <sub><b>Real client · 3 barbers</b></sub>
+      <sub><b>Built for a real barbershop · 1,000+ tests · CI</b></sub>
       <p>Online booking, the staff calendar, payments and a financial report with CSV export.</p>
       <p><code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code></p>
       <a href="https://github.com/vitorazevedop7/AugustoBarbearia/blob/main/docs/media/demonstracao.mp4">Demo video</a> · <a href="https://github.com/vitorazevedop7/AugustoBarbearia">Code</a>
@@ -53,6 +54,6 @@ with AI running 100% on your own computer.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/vitor-azevedo-293609343) · [vitorazevedo340@gmail.com](mailto:vitorazevedo340@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/vitorvianaazevedo) · [vitorazevedo340@gmail.com](mailto:vitorazevedo340@gmail.com)
 
 Portuguese (native) · English (advanced) · Spanish (intermediate)
