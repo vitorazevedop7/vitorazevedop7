@@ -1,6 +1,8 @@
-# Hi, I'm Vitor
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Vitor Azevedo — full-stack developer, building software people actually use, open to internships and remote junior roles">
+</p>
 
-Full-stack developer and Software Engineering student at PUC Minas, in Belo Horizonte, Brazil.
+Hi, I'm Vitor: full-stack developer and Software Engineering student at PUC Minas, in Belo Horizonte, Brazil.
 The software I build is in real use: the case management system of an NGO that supports survivors
 of domestic violence, online booking for a barbershop, and a desktop app that transcribes meetings
 with AI running 100% on your own computer.
