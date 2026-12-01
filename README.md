@@ -1,95 +1,56 @@
+# Hi, I'm Vitor
 
-```
-██╗   ██╗██╗████████╗ ██████╗ ██████╗            █████╗  ███████╗ ███████╗ ██╗   ██╗ ███████╗ ██████╗   ██████╗ 
-██║   ██║██║╚══██╔══╝██╔═══██╗██╔══██╗          ██╔══██╗ ╚════██║ ██╔════╝ ██║   ██║ ██╔════╝ ██╔══██╗ ██╔═══██╗
-██║   ██║██║   ██║   ██║   ██║██████╔╝          ███████║     ██╔╝ █████╗   ██║   ██║ █████╗   ██║  ██║ ██║   ██║ 
-╚██╗ ██╔╝██║   ██║   ██║   ██║██╔══██╗          ██╔══██║    ██╔╝  ██╔══╝   ╚██╗ ██╔╝ ██╔══╝   ██║  ██║ ██║   ██║
- ╚████╔╝ ██║   ██║   ╚██████╔╝██║  ██║          ██║  ██║ ██████╗  ███████╗  ╚████╔╝  ███████╗ ██████╔╝ ╚██████╔╝
-  ╚═══╝  ╚═╝   ╚═╝    ╚═════╝ ╚═╝  ╚═╝          ╚═╝  ╚═╝ ╚═════╝  ╚══════╝   ╚═══╝   ╚══════╝ ╚═════╝   ╚═════╝
+Full-stack developer and Software Engineering student at PUC Minas, in Belo Horizonte, Brazil.
+The software I build is in real use: the case management system of an NGO that supports survivors
+of domestic violence, online booking for a barbershop, and a desktop app that transcribes meetings
+with AI running 100% on your own computer.
 
-```
+**Open to internships and remote junior roles.**
 
-<div align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=22&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=Software+Engineering+%40+PUC+Minas;Full-Stack+Developer" alt="Typing SVG" />
-</div>
+## Featured projects
 
----
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/vitorazevedop7/ata"><img src="https://raw.githubusercontent.com/vitorazevedop7/ata/master/docs/media/ata-demo-poster.png" alt="Ata: meeting list and the generated summary"></a>
+      <h3><a href="https://github.com/vitorazevedop7/ata">Ata</a></h3>
+      <sub><b>v1.0.1 release · CI · tests</b></sub>
+      <p>Records meetings, transcribes them and writes the minutes with local AI. Nothing leaves the computer, and benchmarking made transcription 15× faster.</p>
+      <p><code>Electron</code> <code>React</code> <code>TypeScript</code> <code>whisper.cpp</code> <code>Ollama</code></p>
+      <a href="https://github.com/vitorazevedop7/ata/releases/latest">Download</a> · <a href="https://github.com/vitorazevedop7/ata">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/vitorazevedop7/nave-demo"><img src="https://raw.githubusercontent.com/vitorazevedop7/nave-demo/main/docs/screenshots/readme-dashboard.png" alt="Sistema NAVE: the manager's dashboard"></a>
+      <h3><a href="https://github.com/vitorazevedop7/nave-demo">Sistema NAVE</a></h3>
+      <sub><b>In production · featured work award, PUC Minas</b></sub>
+      <p>Case management for an NGO: intake, scheduling, referrals and clinical records, with access controlled by role and specialty.</p>
+      <p><code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code></p>
+      <a href="https://github.com/vitorazevedop7/nave-demo/blob/main/docs/demo/nave-demo.mp4">Demo video</a> · <a href="https://github.com/vitorazevedop7/nave-demo">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/vitorazevedop7/AugustoBarbearia"><img src="https://raw.githubusercontent.com/vitorazevedop7/AugustoBarbearia/main/docs/media/painel.webp" alt="Augusto Barbearia: the admin dashboard"></a>
+      <h3><a href="https://github.com/vitorazevedop7/AugustoBarbearia">Augusto Barbearia</a></h3>
+      <sub><b>Real client · 3 barbers</b></sub>
+      <p>Online booking, the staff calendar, payments and a financial report with CSV export.</p>
+      <p><code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code></p>
+      <a href="https://github.com/vitorazevedop7/AugustoBarbearia/blob/main/docs/media/demonstracao.mp4">Demo video</a> · <a href="https://github.com/vitorazevedop7/AugustoBarbearia">Code</a>
+    </td>
+  </tr>
+</table>
 
+## What I work with
 
+`TypeScript` `Next.js` `React` `NestJS` `Electron` `Python` `FastAPI` `Java` `Spring Boot`
+`PostgreSQL` `Prisma` `SQLAlchemy` `Docker` `GitHub Actions` `Ollama` `whisper.cpp`
 
-### `> whoami`
+## Now
 
-```yaml
-name:     Vitor Azevedo
-role:     Software Engineer
-school:   PUC Minas — Belo Horizonte, BR
-focus:    Full-Stack Development, Web Designing 
-goal: Remote Software Engineer
-```
+- Building an LLM pipeline that classifies customer complaints (Olist dataset) and measures its accuracy.
+- Studying distributed systems in [ICEIBank](https://github.com/vitorazevedop7/iceibank): Lamport and
+  vector clocks, Bully leader election and offline-first sync.
 
-<br clear="right"/>
+## Contact
 
----
+[LinkedIn](https://www.linkedin.com/in/vitor-azevedo-293609343) · [vitorazevedo340@gmail.com](mailto:vitorazevedo340@gmail.com)
 
-### `> tech --list`
-
-<div align="center">
-
-**Backend**
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-**Database & Infra**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2CA5E0?style=for-the-badge&logo=docker&logoColor=white)
-
-</div>
-
----
-
-### `> projects --featured`
-
-| Project | Stack | Description |
-|--------|-------|-------------|
-| 🔒 [**ToDoSimple**](https://github.com/vitorazevedop7/todosimple-project) | Spring Boot + Next.js | Full-stack task manager with auth |
-
-
----
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/vitorazevedop7/vitorazevedop7/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-</div>
-
----
-
-### `> contact --connect`
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vitor-azevedo-293609343)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vitorazevedo.p7@gmail.com)
-
-</div>
-
----
-
-<div align="center">
-<sub>
-
-```
-[ system: online ] [ status: coding ] [ mission: real impact ]
-```
-
-</sub>
-</div>
+Portuguese (native) · English (advanced) · Spanish (intermediate)
