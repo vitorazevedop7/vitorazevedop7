@@ -39,6 +39,7 @@
 <text x="450" y="31" text-anchor="middle" class="mono" style="font-size:13px;fill:#6e7681">vitor@github: ~</text>
 <text x="44" y="104" class="sans name">Vitor Azevedo</text>
 <text x="44" y="158" class="mono" style="fill:#3fb950">$</text>
+<rect class="cur" x="72" y="139" width="11" height="23" rx="1" fill="#58a6ff"/>
 <g class="g0">
   <text x="70" y="158" class="mono" textLength="240" lengthAdjust="spacing">full-stack developer</text>
   <g class="c0"><rect x="70" y="136" width="264" height="30" fill="#0d1117"/><rect class="cur" x="72" y="139" width="11" height="23" rx="1" fill="#58a6ff"/></g>
