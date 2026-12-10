@@ -2,8 +2,9 @@
   <img src="assets/header.svg" width="100%" alt="Vitor Azevedo — full-stack developer, building software people actually use, open to internships and remote junior roles">
 </p>
 
-Hi, I'm Vitor: full-stack developer and Software Engineering student at PUC Minas, in Belo Horizonte, Brazil.
-I build complete products, from the first benchmark to a working release: the case management
+Hi, I'm Vitor: AI and full-stack developer and Software Engineering student at PUC Minas, in Belo Horizonte, Brazil.
+I build complete products, from the first benchmark to a working release: an LLM-powered radar of AI in
+healthcare that a medical school league uses every week, the case management
 system an NGO that supports survivors of domestic violence uses every day, a booking and management
 system built for a three-barber shop, and a desktop app that transcribes meetings with AI running
 100% on your own computer.
@@ -14,6 +15,14 @@ system built for a three-barber shop, and a desktop app that transcribes meeting
 
 <table>
   <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/vitorazevedop7/laias-radar"><img src="https://raw.githubusercontent.com/vitorazevedop7/laias-radar/master/docs/img/hero.webp" alt="LAIAS Radar: the weekly highlights"></a>
+      <h3><a href="https://github.com/vitorazevedop7/laias-radar">LAIAS Radar</a></h3>
+      <sub><b>In use by a medical school AI league · 77 tests · CI</b></sub>
+      <p>Weekly radar of AI in healthcare: collects from ~140 sources, scores relevance, then an LLM re-ranks and writes summaries and post drafts for human review.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Gemini</code> <code>React</code> <code>PostgreSQL</code></p>
+      <a href="https://laias-radar.onrender.com">Live</a> · <a href="https://github.com/vitorazevedop7/laias-radar/blob/master/docs/video/laias-radar-demo.mp4">Demo video</a> · <a href="https://github.com/vitorazevedop7/laias-radar">Code</a>
+    </td>
     <td width="33%" valign="top">
       <a href="https://github.com/vitorazevedop7/ata"><img src="https://raw.githubusercontent.com/vitorazevedop7/ata/master/docs/media/ata-demo-poster.png" alt="Ata: meeting list and the generated summary"></a>
       <h3><a href="https://github.com/vitorazevedop7/ata">Ata</a></h3>
@@ -30,6 +39,8 @@ system built for a three-barber shop, and a desktop app that transcribes meeting
       <p><code>NestJS</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Prisma</code></p>
       <a href="https://github.com/vitorazevedop7/nave-demo/blob/main/docs/demo/nave-demo.mp4">Demo video</a> · <a href="https://github.com/vitorazevedop7/nave-demo">Code</a>
     </td>
+  </tr>
+  <tr>
     <td width="33%" valign="top">
       <a href="https://github.com/vitorazevedop7/AugustoBarbearia"><img src="https://raw.githubusercontent.com/vitorazevedop7/AugustoBarbearia/main/docs/media/painel.webp" alt="Augusto Barbearia: the admin dashboard"></a>
       <h3><a href="https://github.com/vitorazevedop7/AugustoBarbearia">Augusto Barbearia</a></h3>
@@ -38,13 +49,30 @@ system built for a three-barber shop, and a desktop app that transcribes meeting
       <p><code>Next.js</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>Docker</code></p>
       <a href="https://github.com/vitorazevedop7/AugustoBarbearia/blob/main/docs/media/demonstracao.mp4">Demo video</a> · <a href="https://github.com/vitorazevedop7/AugustoBarbearia">Code</a>
     </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/vitorazevedop7/iceibank"><img src="https://raw.githubusercontent.com/vitorazevedop7/iceibank/main/evidencias/sprint4/2pc-commit.png" alt="ICEIBank: a transfer committed with two-phase commit"></a>
+      <h3><a href="https://github.com/vitorazevedop7/iceibank">ICEIBank</a></h3>
+      <sub><b>Distributed systems · 40 tests · Docker</b></sub>
+      <p>A bank split across 3 servers: vector clocks, Bully leader election, two-phase commit with crash recovery and an offline-first Flutter app.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>Docker</code> <code>Flutter</code> <code>LocalStack</code></p>
+      <a href="https://github.com/vitorazevedop7/iceibank/blob/main/RESPOSTAS.md">Design notes</a> · <a href="https://github.com/vitorazevedop7/iceibank">Code</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/vitorazevedop7/Gutour"><img src="https://raw.githubusercontent.com/vitorazevedop7/Gutour/main/docs/screenshots/home.jpg" alt="GUTOUR: the home page"></a>
+      <h3><a href="https://github.com/vitorazevedop7/Gutour">GUTOUR</a></h3>
+      <sub><b>Live site · CI · SEO</b></sub>
+      <p>Website for a premium motorcycle travel agency in Europe: data-driven trip pages, static generation and accessible, responsive UI.</p>
+      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+      <a href="https://gutour.vercel.app">Live</a> · <a href="https://github.com/vitorazevedop7/Gutour">Code</a>
+    </td>
   </tr>
 </table>
 
 ## What I work with
 
 `TypeScript` `Next.js` `React` `NestJS` `Electron` `Python` `FastAPI` `Java` `Spring Boot`
-`PostgreSQL` `Prisma` `SQLAlchemy` `Docker` `GitHub Actions` `Ollama` `whisper.cpp`
+`PostgreSQL` `Prisma` `SQLAlchemy` `Docker` `GitHub Actions`
+`LLMs` `Gemini API` `Ollama` `whisper.cpp` `Prompt engineering`
 
 ## Now
 
