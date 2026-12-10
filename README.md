@@ -58,12 +58,12 @@ system built for a three-barber shop, and a desktop app that transcribes meeting
       <a href="https://github.com/vitorazevedop7/iceibank/blob/main/RESPOSTAS.md">Design notes</a> · <a href="https://github.com/vitorazevedop7/iceibank">Code</a>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/vitorazevedop7/Gutour"><img src="https://raw.githubusercontent.com/vitorazevedop7/Gutour/main/docs/screenshots/home.jpg" alt="GUTOUR: the home page"></a>
-      <h3><a href="https://github.com/vitorazevedop7/Gutour">GUTOUR</a></h3>
-      <sub><b>Live site · CI · SEO</b></sub>
-      <p>Website for a premium motorcycle travel agency in Europe: data-driven trip pages, static generation and accessible, responsive UI.</p>
-      <p><code>Next.js</code> <code>React</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-      <a href="https://gutour.vercel.app">Live</a> · <a href="https://github.com/vitorazevedop7/Gutour">Code</a>
+      <a href="https://github.com/vitorazevedop7/fg-consultoria"><img src="https://raw.githubusercontent.com/vitorazevedop7/fg-consultoria/main/docs/media/hero.jpg" alt="FG Consultoria: hero over the WebGL background"></a>
+      <h3><a href="https://github.com/vitorazevedop7/fg-consultoria">FG Consultoria</a></h3>
+      <sub><b>Client site · e2e tests on 6 browsers · CI</b></sub>
+      <p>Site for a strategy and M&amp;A firm: hand-written WebGL background, scroll-driven sections, accessibility (axe, WCAG 2.2 AA) and performance budgets enforced by tests.</p>
+      <p><code>Next.js</code> <code>WebGL</code> <code>GSAP</code> <code>Playwright</code></p>
+      <a href="https://fgconsultoria.fgconsultoria-site.workers.dev">Live</a> · <a href="https://github.com/vitorazevedop7/fg-consultoria">Code</a>
     </td>
   </tr>
 </table>
