@@ -76,7 +76,6 @@ system built for a three-barber shop, and a desktop app that transcribes meeting
 
 ## Now
 
-- Building an LLM pipeline that classifies customer complaints (Olist dataset) and measures its accuracy.
 - Studying distributed systems in [ICEIBank](https://github.com/vitorazevedop7/iceibank): Lamport and
   vector clocks, Bully leader election and offline-first sync.
 
