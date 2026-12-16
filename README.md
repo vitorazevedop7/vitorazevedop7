@@ -27,7 +27,7 @@ system built for a three-barber shop, and a desktop app that transcribes meeting
       <a href="https://github.com/vitorazevedop7/ata"><img src="https://raw.githubusercontent.com/vitorazevedop7/ata/master/docs/media/ata-demo-poster.png" alt="Ata: meeting list and the generated summary"></a>
       <h3><a href="https://github.com/vitorazevedop7/ata">Ata</a></h3>
       <sub><b>v1.0.1 release · CI · tests</b></sub>
-      <p>Records meetings, transcribes them and writes the minutes with local AI. Nothing leaves the computer, and benchmarking made transcription 15× faster.</p>
+      <p>Records meetings, transcribes them and writes the minutes with local AI. Nothing leaves the computer, and benchmarking made transcription 15× faster than beam search on the same GPU.</p>
       <p><code>Electron</code> <code>React</code> <code>TypeScript</code> <code>whisper.cpp</code> <code>Ollama</code></p>
       <a href="https://github.com/vitorazevedop7/ata/releases/latest">Download</a> · <a href="https://github.com/vitorazevedop7/ata">Code</a>
     </td>
